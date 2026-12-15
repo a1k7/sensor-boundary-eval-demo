@@ -1,0 +1,1 @@
+"""Synthetic Sensor-to-Runtime Boundary Evaluation Harness."""
